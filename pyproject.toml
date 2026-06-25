@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elrs-crsf-parser"
+version = "1.0.0"
+description = "Windows desktop helper for parsing ELRS/CRSF serial channel data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "zhang22515" }]
+keywords = ["elrs", "crsf", "serial", "expresslrs", "rc"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications",
+]
+dependencies = ["pyserial==3.5"]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.10,<7"]
+
+[project.urls]
+Homepage = "https://github.com/zhang22515/CRSF-"
+Repository = "https://github.com/zhang22515/CRSF-"
+Issues = "https://github.com/zhang22515/CRSF-/issues"
+
+[project.scripts]
+elrs-crsf-parser = "elrs_crsf_parser.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
